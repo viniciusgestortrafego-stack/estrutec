@@ -62,6 +62,7 @@ const html = `<!--
 <div id="estrutec-lp">
 ${body.trim()}
 </div>
+<script src="https://crm.geniusassessoriadigital.com.br/track.js" data-key="e4421178-3348-4757-bea0-bcd1a3bc7b78" defer></script>
 <script>(function(w,d,s,l,i){if(w.google_tag_manager&&w.google_tag_manager[i])return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5DLHWFCJ');</script>
 <script>
 (function () {
